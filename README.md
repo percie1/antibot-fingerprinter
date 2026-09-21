@@ -30,7 +30,7 @@ Knowing the stack before deeper engagement changes your approach entirely: Akama
 ## Installation
 
 ```bash
-git clone https://github.com/yourhandle/antibot-fingerprinter
+ git clone https://github.com/percie1/antibot-fingerprinter
 cd antibot-fingerprinter
 pip install requests
 ```
