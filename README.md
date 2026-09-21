@@ -30,8 +30,12 @@ Knowing the stack before deeper engagement changes your approach entirely: Akama
 ## Installation
 
 ```bash
- git clone https://github.com/percie1/antibot-fingerprinter
+git clone https://github.com/percie1/antibot-fingerprinter
 cd antibot-fingerprinter
+
+python -m venv .venv
+source .venv/bin/activate
+
 pip install requests
 ```
 
